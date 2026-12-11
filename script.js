@@ -13,7 +13,7 @@ const performances = [
   {
     id: "between-the-lights",
     title: "Between the Lights",
-    price: 250,
+    price: 450,
   },
 ];
 
@@ -23,6 +23,13 @@ const summaryPerformance = document.getElementById("summary-performance");
 const ticketCountInput = document.getElementById("ticket-count");
 const summaryTickets = document.getElementById("summary-tickets");
 const summaryTotal = document.getElementById("summary-total");
+const bookingButtons = document.querySelectorAll(".performance-card button");
+const bookingSection = document.getElementById("booking");
+const bookingForm = document.getElementById("booking-form");
+const customerNameInput = document.getElementById("customer-name");
+const customerEmailInput = document.getElementById("customer-email");
+const bookingConfirmation = document.getElementById("booking-confirmation");
+const newBookingButton = document.getElementById("new-booking-button");
 
 function updateSummary() {
   const selectedId = performanceSelect.value;
@@ -55,8 +62,79 @@ function updateSummary() {
   }
 }
 
+function handleBooking(event) {
+  // Stop the page from reloading
+  event.preventDefault();
+
+  // Read the form values
+  const customerName = customerNameInput.value.trim();
+  const customerEmail = customerEmailInput.value.trim();
+  const ticketCount = Number(ticketCountInput.value);
+
+  const selectedPerformance = performances.find(function (performance) {
+    return performance.id === performanceSelect.value;
+  });
+
+  // Check that a performance was found
+  if (!selectedPerformance) {
+    bookingConfirmation.textContent = "Please select a performance.";
+    return;
+  }
+
+  // Check the number of tickets
+  if (!Number.isInteger(ticketCount) || ticketCount < 1 || ticketCount > 10) {
+    bookingConfirmation.textContent =
+      "Please enter between 1 and 10 whole tickets.";
+    return;
+  }
+
+  // Check the customer details
+  if (customerName === "" || customerEmail === "") {
+    bookingConfirmation.textContent =
+      "Please enter your name and email address.";
+    return;
+  }
+
+  const totalPrice = selectedPerformance.price * ticketCount;
+
+  // Show the booking confirmation
+  bookingConfirmation.textContent = `Your booking is confirmed! Thank you, ${customerName}.
+    Performance: ${selectedPerformance.title}. Tickets: ${ticketCount}.
+    Total: ${totalPrice} NOK. Email: ${customerEmail}.`;
+  newBookingButton.hidden = false;
+}
+
+function startNewBooking() {
+  // Restore the forms default values
+  bookingForm.reset();
+
+  // Clear the confirmation and hide the button
+  bookingConfirmation.textContent = "";
+  newBookingButton.hidden = true;
+
+  // Update the summary to match the reset form
+  updateSummary();
+
+  // Move keyboard focus to the performance selection
+  performanceSelect.focus();
+}
+
 performanceSelect.addEventListener("change", updateSummary);
 ticketCountInput.addEventListener("input", updateSummary);
+bookingForm.addEventListener("submit", handleBooking);
+newBookingButton.addEventListener("click", startNewBooking);
 
-// Set the summary when the page opens
-updateSummary();
+bookingButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    const performanceId = button.dataset.performanceId;
+
+    performanceSelect.value = performanceId;
+
+    updateSummary();
+
+    bookingSection.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  });
+});

@@ -324,6 +324,27 @@ select {
   font-weight: 700;
 }
 
+#booking-confirmation:not(:empty) {
+  margin-top: var(--space-large);
+  font-weight: 700;
+}
+
+#new-booking-button {
+  margin-top: var(--space-medium);
+  padding: 0.875rem 1.5rem;
+
+  border: 1px solid currentColor;
+  border-radius: 0.375rem;
+
+  background-color: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+#new-booking-button:hover {
+  text-decoration: underline;
+}
+
 /* ========================= */
 /* FOOTER                    */
 /* ========================= */
