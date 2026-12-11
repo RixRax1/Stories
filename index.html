@@ -121,6 +121,77 @@
           </article>
         </div>
       </section>
+
+      <section id="booking" aria-labelledby="booking-title">
+        <h2 id="booking-title">Book your next experience</h2>
+        <p>Choose your performance and reserve your tickets.</p>
+
+        <div class="booking-layout"></div>
+        <!-- Booking forms -->
+        <form action="" id="booking-form">
+          <div class="form-field">
+            <label for="performance">Select a performance</label>
+
+            <select name="performance" id="performance" required>
+              <option value="">Choose a performance</option>
+              <option value="the-last-letter">The Last Letter</option>
+              <option value="a-perfect-disaster">A Perfect Disaster</option>
+              <option value="between-the-lights">Between the Lights</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="ticket-count">Number of tickets</label>
+
+            <input
+              type="number"
+              id="ticket-count"
+              name="ticketCount"
+              min="1"
+              max="10"
+              value="1"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="customer-name">Full name</label>
+
+            <input
+              type="text"
+              id="customer-name"
+              name="customerName"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="customer-email">Email adress</label>
+
+            <input
+              type="email"
+              id="customer-email"
+              name="customerEmail"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <button type="submit">Confirm booking</button>
+        </form>
+
+        <!-- Booking summary -->
+        <aside class="booking-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">Your booking</h3>
+
+          <div aria-live="polite">
+            <p id="summary-performance">No performance selected</p>
+            <p id="summary-tickets">Tickets: 1</p>
+            <p id="summary-total">Total: 0 NOK</p>
+          </div>
+        </aside>
+      </section>
     </main>
 
     <footer id="about">
