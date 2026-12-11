@@ -11,192 +11,221 @@
     <title>Stories</title>
   </head>
   <body>
-    <header>
-      <a href="index.html">Stories</a>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="site-logo" href="index.html">Stories</a>
 
-      <nav aria-label="Main navigation">
-        <a href="#performances">What's On</a>
-        <a href="#booking">Book Tickets</a>
-        <a href="#about">About Us</a>
-      </nav>
+        <nav class="nav-links" aria-label="Main navigation">
+          <ul>
+            <li><a href="#performances">What's On</a></li>
+            <li><a href="#booking">Book Tickets</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-content">
-          <p>Your next theatre experience</p>
+        <div class="container hero-row">
+          <div class="hero-content">
+            <p>Your next theatre experience</p>
 
-          <h1 id="hero-title">Stories come alive on stage.</h1>
+            <h1 id="hero-title">Stories come alive on stage.</h1>
 
-          <p>
-            Discover new perspectives, unforgettable characters and evenings
-            worth sharing.
-          </p>
+            <p>
+              Discover new perspectives, unforgettable characters and evenings
+              worth sharing.
+            </p>
 
-          <a href="#performances">Explore performances</a>
+            <a class="hero-button" href="#performances">
+              Explore performances
+            </a>
+          </div>
+          <img
+            class="hero-image"
+            src="./images/heroimg.jpg"
+            alt="3 actors posing behind red carpet"
+          />
         </div>
       </section>
 
       <section id="performances" aria-labelledby="performances-title">
-        <h2 id="performances-title">What's on</h2>
-        <p>Find your next story.</p>
+        <div class="container">
+          <h2 id="performances-title">What's on</h2>
+          <p>Find your next story.</p>
 
-        <div class="performance-list">
-          <article class="performance-card">
-            <img
-              src="./images/TheLastLetter.jpg"
-              alt="An actor standing alone on stage in hazy lighting"
-            />
+          <div class="performance-list">
+            <article class="performance-card">
+              <img
+                src="./images/TheLastLetter.jpg"
+                alt="An actor standing alone on stage in hazy lighting"
+              />
 
-            <div class="performance-content">
-              <p class="performance-category">Musical</p>
+              <div class="performance-content">
+                <p class="performance-category">Musical</p>
 
-              <h3>The Last Letter</h3>
+                <h3>The Last Letter</h3>
 
-              <p>A mysterious letter brings two strangers together.</p>
+                <p>A mysterious letter brings two strangers together.</p>
 
-              <p>
-                <time datetime="2027-03-15T19:00"> 15 March 2027 - 19:00 </time>
-              </p>
+                <p>
+                  <time datetime="2027-03-15T19:00">
+                    15 March 2027 - 19:00
+                  </time>
+                </p>
 
-              <p>Main Stage</p>
-              <p class="performance-price">350 NOK per ticket</p>
+                <p>Main Stage</p>
+                <p class="performance-price">350 NOK per ticket</p>
 
-              <button type="button" data-performance-id="the-last-letter">
-                Book tickets
-              </button>
-            </div>
-          </article>
+                <button type="button" data-performance-id="the-last-letter">
+                  Book tickets
+                </button>
+              </div>
+            </article>
 
-          <article class="performance-card">
-            <img
-              src="./images/perfectdisaster.jpg"
-              alt="Actors under a blanket simulating waves"
-            />
+            <article class="performance-card">
+              <img
+                src="./images/perfectdisaster.jpg"
+                alt="Actors under a blanket simulating waves"
+              />
 
-            <div class="performance-contet">
-              <p class="performance-category">Drama</p>
+              <div class="performance-content">
+                <p class="performance-category">Drama</p>
 
-              <h3>A Perfect Disaster</h3>
+                <h3>A Perfect Disaster</h3>
 
-              <p>The perfect natural disaster</p>
+                <p>The perfect natural disaster</p>
 
-              <p>
-                <time datetime="2027-03-18T19:30"> 18 March 2027 - 19:30 </time>
-              </p>
+                <p>
+                  <time datetime="2027-03-18T19:30">
+                    18 March 2027 - 19:30
+                  </time>
+                </p>
 
-              <p>Studio Stage</p>
-              <p class="performance-price">290 NOK per ticket</p>
+                <p>Studio Stage</p>
+                <p class="performance-price">290 NOK per ticket</p>
 
-              <button type="button" data-performance-id="a-perfect-disaster">
-                Book tickets
-              </button>
-            </div>
-          </article>
+                <button type="button" data-performance-id="a-perfect-disaster">
+                  Book tickets
+                </button>
+              </div>
+            </article>
 
-          <article class="performance-card">
-            <img
-              src="./images/BetweentheLights.jpg"
-              alt="An empty chair with lights on"
-            />
+            <article class="performance-card">
+              <img
+                src="./images/BetweentheLights.jpg"
+                alt="An empty chair with lights on"
+              />
 
-            <div class="performance-content">
-              <p class="performance-category">Comedy</p>
+              <div class="performance-content">
+                <p class="performance-category">Comedy</p>
 
-              <h3>Between the Lights</h3>
+                <h3>Between the Lights</h3>
 
-              <p>A story of friendship and dreams told through music</p>
+                <p>A story of friendship and dreams told through music</p>
 
-              <p>
-                <time datetime="2027-03-22T18:00"> 22 March 2027 - 18:00 </time>
-              </p>
+                <p>
+                  <time datetime="2027-03-22T18:00">
+                    22 March 2027 - 18:00
+                  </time>
+                </p>
 
-              <p>Main Stage</p>
-              <p class="performance-price">450 NOK per ticket</p>
+                <p>Main Stage</p>
+                <p class="performance-price">450 NOK per ticket</p>
 
-              <button type="button" data-performance-id="between-the-lights">
-                Book tickets
-              </button>
-            </div>
-          </article>
+                <button type="button" data-performance-id="between-the-lights">
+                  Book tickets
+                </button>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <section id="booking" aria-labelledby="booking-title">
-        <h2 id="booking-title">Book your next experience</h2>
-        <p>Choose your performance and reserve your tickets.</p>
+        <div class="container">
+          <h2 id="booking-title">Book your next experience</h2>
+          <p>Choose your performance and reserve your tickets.</p>
 
-        <div class="booking-layout"></div>
-        <!-- Booking forms -->
-        <form action="" id="booking-form">
-          <div class="form-field">
-            <label for="performance">Select a performance</label>
+          <div class="booking-layout">
+            <!-- Booking form -->
+            <form id="booking-form">
+              <div class="form-field">
+                <label for="performance">Select a performance</label>
 
-            <select name="performance" id="performance" required>
-              <option value="">Choose a performance</option>
-              <option value="the-last-letter">The Last Letter</option>
-              <option value="a-perfect-disaster">A Perfect Disaster</option>
-              <option value="between-the-lights">Between the Lights</option>
-            </select>
+                <select name="performance" id="performance" required>
+                  <option value="">Choose a performance</option>
+                  <option value="the-last-letter">The Last Letter</option>
+                  <option value="a-perfect-disaster">A Perfect Disaster</option>
+                  <option value="between-the-lights">Between the Lights</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="ticket-count">Number of tickets</label>
+
+                <input
+                  type="number"
+                  id="ticket-count"
+                  name="ticketCount"
+                  min="1"
+                  max="10"
+                  value="1"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="customer-name">Full name</label>
+
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="customer-email">Email address</label>
+
+                <input
+                  type="email"
+                  id="customer-email"
+                  name="customerEmail"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <button type="submit">Confirm booking</button>
+            </form>
+
+            <!-- Booking summary -->
+            <aside class="booking-summary" aria-labelledby="summary-title">
+              <h3 id="summary-title">Your booking</h3>
+
+              <div aria-live="polite">
+                <p id="summary-performance">No performance selected</p>
+                <p id="summary-tickets">Tickets: 1</p>
+                <p id="summary-total">Total: 0 NOK</p>
+              </div>
+            </aside>
           </div>
-
-          <div class="form-field">
-            <label for="ticket-count">Number of tickets</label>
-
-            <input
-              type="number"
-              id="ticket-count"
-              name="ticketCount"
-              min="1"
-              max="10"
-              value="1"
-              required
-            />
-          </div>
-
-          <div class="form-field">
-            <label for="customer-name">Full name</label>
-
-            <input
-              type="text"
-              id="customer-name"
-              name="customerName"
-              autocomplete="name"
-              required
-            />
-          </div>
-
-          <div class="form-field">
-            <label for="customer-email">Email adress</label>
-
-            <input
-              type="email"
-              id="customer-email"
-              name="customerEmail"
-              autocomplete="email"
-              required
-            />
-          </div>
-
-          <button type="submit">Confirm booking</button>
-        </form>
-
-        <!-- Booking summary -->
-        <aside class="booking-summary" aria-labelledby="summary-title">
-          <h3 id="summary-title">Your booking</h3>
-
-          <div aria-live="polite">
-            <p id="summary-performance">No performance selected</p>
-            <p id="summary-tickets">Tickets: 1</p>
-            <p id="summary-total">Total: 0 NOK</p>
-          </div>
-        </aside>
+        </div>
       </section>
     </main>
 
-    <footer id="about">
-      <p>Stories - Theatre for curious minds</p>
-      <p>Contact: hello@stories.example</p>
+    <footer class="site-footer" id="about">
+      <div class="container footer-row">
+        <p>Stories — Theatre for curious minds.</p>
+        <p>
+          Contact:
+          <a href="mailto:hello@stories.example"> hello@stories.example </a>
+        </p>
+      </div>
     </footer>
   </body>
 </html>
