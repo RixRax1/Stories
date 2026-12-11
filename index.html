@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Buy theater tickets for different stories."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Stories</title>
+  </head>
+  <body>
+    <header>
+      <a href="index.html">Stories</a>
+
+      <nav aria-label="Main navigation">
+        <a href="#performances">What's On</a>
+        <a href="#booking">Book Tickets</a>
+        <a href="#about">About Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p>Your next theatre experience</p>
+
+          <h1 id="hero-title">Stories come alive on stage.</h1>
+
+          <p>
+            Discover new perspectives, unforgettable characters and evenings
+            worth sharing.
+          </p>
+
+          <a href="#performances">Explore performances</a>
+        </div>
+      </section>
+
+      <section id="performances" aria-labelledby="performances-title">
+        <h2 id="performances-title">What's on</h2>
+        <p>Find your next story.</p>
+
+        <div class="performance-list">
+          <article class="performance-card">
+            <img
+              src="./images/TheLastLetter.jpg"
+              alt="An actor standing alone on stage in hazy lighting"
+            />
+
+            <div class="performance-content">
+              <p class="performance-category">Musical</p>
+
+              <h3>The Last Letter</h3>
+
+              <p>A mysterious letter brings two strangers together.</p>
+
+              <p>
+                <time datetime="2027-03-15T19:00"> 15 March 2027 - 19:00 </time>
+              </p>
+
+              <p>Main Stage</p>
+              <p class="performance-price">350 NOK per ticket</p>
+
+              <button type="button" data-performance-id="the-last-letter">
+                Book tickets
+              </button>
+            </div>
+          </article>
+
+          <article class="performance-card">
+            <img
+              src="./images/perfectdisaster.jpg"
+              alt="Actors under a blanket simulating waves"
+            />
+
+            <div class="performance-contet">
+              <p class="performance-category">Drama</p>
+
+              <h3>A Perfect Disaster</h3>
+
+              <p>The perfect natural disaster</p>
+
+              <p>
+                <time datetime="2027-03-18T19:30"> 18 March 2027 - 19:30 </time>
+              </p>
+
+              <p>Studio Stage</p>
+              <p class="performance-price">290 NOK per ticket</p>
+
+              <button type="button" data-performance-id="a-perfect-disaster">
+                Book tickets
+              </button>
+            </div>
+          </article>
+
+          <article class="performance-card">
+            <img
+              src="./images/BetweentheLights.jpg"
+              alt="An empty chair with lights on"
+            />
+
+            <div class="performance-content">
+              <p class="performance-category">Comedy</p>
+
+              <h3>Between the Lights</h3>
+
+              <p>A story of friendship and dreams told through music</p>
+
+              <p>
+                <time datetime="2027-03-22T18:00"> 22 March 2027 - 18:00 </time>
+              </p>
+
+              <p>Main Stage</p>
+              <p class="performance-price">450 NOK per ticket</p>
+
+              <button type="button" data-performance-id="between-the-lights">
+                Book tickets
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="about">
+      <p>Stories - Theatre for curious minds</p>
+      <p>Contact: hello@stories.example</p>
+    </footer>
+  </body>
+</html>
