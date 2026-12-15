@@ -15,6 +15,21 @@ const performances = [
     title: "Between the Lights",
     price: 450,
   },
+  {
+    id: "midnight-melody",
+    title: "Midnight Melody",
+    price: 390,
+  },
+  {
+    id: "the-wrong-guest",
+    title: "The Wrong Guest",
+    price: 310,
+  },
+  {
+    id: "echoes-of-home",
+    title: "Echoes of Home",
+    price: 340,
+  },
 ];
 
 // Get elements from the page
@@ -30,6 +45,24 @@ const customerNameInput = document.getElementById("customer-name");
 const customerEmailInput = document.getElementById("customer-email");
 const bookingConfirmation = document.getElementById("booking-confirmation");
 const newBookingButton = document.getElementById("new-booking-button");
+const performanceList = document.getElementById("performance-list");
+const previousPerformanceButton = document.getElementById(
+  "previous-performance",
+);
+const nextPerformanceButton = document.getElementById("next-performance");
+
+function scrollPerformances(direction) {
+  const firstCard = performanceList.querySelector(".performance-card");
+
+  const cardWidth = firstCard.getBoundingClientRect().width;
+  const gap = parseFloat(getComputedStyle(performanceList).columnGap);
+  const scrollDistance = cardWidth + gap;
+
+  performanceList.scrollBy({
+    left: scrollDistance * direction,
+    behavior: "smooth",
+  });
+}
 
 function updateSummary() {
   const selectedId = performanceSelect.value;
@@ -123,6 +156,13 @@ performanceSelect.addEventListener("change", updateSummary);
 ticketCountInput.addEventListener("input", updateSummary);
 bookingForm.addEventListener("submit", handleBooking);
 newBookingButton.addEventListener("click", startNewBooking);
+previousPerformanceButton.addEventListener("click", function () {
+  scrollPerformances(-1);
+});
+
+nextPerformanceButton.addEventListener("click", function () {
+  scrollPerformances(1);
+});
 
 bookingButtons.forEach(function (button) {
   button.addEventListener("click", function () {

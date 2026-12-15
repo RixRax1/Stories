@@ -44,10 +44,37 @@
 
       <section id="performances" aria-labelledby="performances-title">
         <div class="container">
-          <h2 id="performances-title">What's on</h2>
-          <p>Find your next story.</p>
+          <div class="performance-heading">
+            <h2 id="performances-title">What's on</h2>
 
-          <div class="performance-list">
+            <div class="performance-controls">
+              <button
+                type="button"
+                id="previous-performance"
+                aria-label="Scroll to previous performances"
+                aria-controls="performance-list"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+
+              <button
+                type="button"
+                id="next-performance"
+                aria-label="Scroll to next performances"
+                aria-controls="performance-list"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="performance-list"
+            id="performance-list"
+            tabindex="0"
+            role="region"
+            aria-label="Performances"
+          >
             <article class="performance-card">
               <img
                 src="./images/TheLastLetter.jpg"
@@ -145,6 +172,102 @@
                 </button>
               </div>
             </article>
+
+            <article class="performance-card">
+              <img
+                src="./images/midnight.jpg"
+                alt="An actress dancing on the stage"
+              />
+
+              <div class="performance-content">
+                <p class="performance-category">Musical</p>
+
+                <h3>Midnight Melody</h3>
+
+                <p>
+                  A young singer finds an unexpected home in a late-night jazz
+                  club. As opening night approaches, she must choose between a
+                  familiar life and the dream she has kept secret.
+                </p>
+
+                <p>
+                  <time datetime="2027-03-25T19:00">
+                    25 March 2027 - 19:00
+                  </time>
+                </p>
+
+                <p>Main Stage</p>
+                <p class="performance-price">390 NOK per ticket</p>
+
+                <button type="button" data-performance-id="midnight-melody">
+                  Book tickets
+                </button>
+              </div>
+            </article>
+
+            <article class="performance-card">
+              <img
+                src="./images/guest.jpg"
+                alt="Five actors dancing on the stage"
+              />
+
+              <div class="performance-content">
+                <p class="performance-category">Comedy</p>
+
+                <h3>The Wrong Guest</h3>
+
+                <p>
+                  An unexpected guest arrives at an engagement party and is
+                  mistaken for someone important. One small lie becomes an
+                  evening of awkward introductions and ridiculous surprises.
+                </p>
+
+                <p>
+                  <time datetime="2027-03-28T18:30">
+                    28 March 2027 - 18:30
+                  </time>
+                </p>
+
+                <p>Studio Stage</p>
+                <p class="performance-price">310 NOK per ticket</p>
+
+                <button type="button" data-performance-id="the-wrong-guest">
+                  Book tickets
+                </button>
+              </div>
+            </article>
+
+            <article class="performance-card">
+              <img
+                src="./images/echoes.jpg"
+                alt="An actress holder her hands in front of her face on the stage"
+              />
+
+              <div class="performance-content">
+                <p class="performance-category">Drama</p>
+
+                <h3>Echoes of Home</h3>
+
+                <p>
+                  Two siblings return to their childhood home to prepare it for
+                  sale. Among forgotten belongings, they discover different
+                  memories of the past and a chance to reconnect.
+                </p>
+
+                <p>
+                  <time datetime="2027-04-02T19:00">
+                    2 April 2027 - 19:00
+                  </time>
+                </p>
+
+                <p>Main Stage</p>
+                <p class="performance-price">340 NOK per ticket</p>
+
+                <button type="button" data-performance-id="echoes-of-home">
+                  Book tickets
+                </button>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -165,6 +288,9 @@
                   <option value="the-last-letter">The Last Letter</option>
                   <option value="a-perfect-disaster">A Perfect Disaster</option>
                   <option value="between-the-lights">Between the Lights</option>
+                  <option value="midnight-melody">Midnight Melody</option>
+                  <option value="the-wrong-guest">The Wrong Guest</option>
+                  <option value="echoes-of-home">Echoes of Home</option>
                 </select>
               </div>
 
@@ -220,7 +346,6 @@
               </div>
             </aside>
           </div>
-          <div id="booking-confirmation" role="status"></div>
           <div id="booking-confirmation" role="status"></div>
 
           <button type="button" id="new-booking-button" hidden>

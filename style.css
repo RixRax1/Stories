@@ -25,6 +25,11 @@
 
   /* Container */
   --container-width: 90rem;
+
+  /* Border radius */
+  --radius-button: 0.5rem;
+  --radius-card: 1rem;
+  --radius-input: 0.5rem;
 }
 
 /* ========================= */
@@ -160,7 +165,7 @@ footer[id] {
   padding: 0.875rem 1.5rem;
 
   border: 1px solid var(--text-color);
-  border-radius: 0;
+  border-radius: var(--radius-button);
 
   background-color: transparent;
   color: var(--text-color);
@@ -168,7 +173,7 @@ footer[id] {
 }
 
 .hero-button:hover {
-  background-color: var(--text-color);
+  background-color: var(--accent-color);
   color: var(--main-bg);
 }
 
@@ -182,27 +187,32 @@ footer[id] {
 }
 
 #performances h2 {
-  margin-bottom: var(--space-small);
+  margin-bottom: 0;
   font-size: 2rem;
   line-height: 1.2;
 }
 
 .performance-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: var(--space-large);
   margin-top: var(--space-large);
+
+  overflow-x: auto;
+  padding-bottom: var(--space-small);
 }
 
 .performance-card {
   display: flex;
   flex-direction: column;
-  flex: 1 1 18rem;
+  flex: 0 0 25rem;
+  max-width: 100%;
   min-width: 0;
 
   border: 1px solid var(--text-color);
   background-color: var(--card-bg);
   overflow: hidden;
+  border-radius: var(--radius-card);
 }
 
 .performance-card img {
@@ -239,7 +249,7 @@ footer[id] {
   padding: 0.75rem 1.25rem;
 
   border: 1px solid var(--text-color);
-  border-radius: 0;
+  border-radius: var(--radius-button);
 
   background-color: var(--text-color);
   color: var(--main-bg);
@@ -247,8 +257,40 @@ footer[id] {
 }
 
 .performance-content button:hover {
-  background-color: var(--main-bg);
+  background-color: var(--accent-color);
+  color: var(--main-bg);
+}
+
+.performance-controls {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-small);
+}
+
+.performance-controls button {
+  width: 3rem;
+  height: 3rem;
+
+  border: 1px solid var(--text-color);
+  border-radius: var(--radius-button);
+
+  background-color: transparent;
   color: var(--text-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.performance-controls button:hover {
+  background-color: var(--accent-color);
+  color: var(--main-bg);
+}
+
+.performance-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-small);
+  margin-bottom: var(--space-small);
 }
 
 /* ========================= */
@@ -300,7 +342,7 @@ footer[id] {
   padding: 0.75rem;
 
   border: 1px solid var(--text-color);
-  border-radius: 0;
+  border-radius: var(--radius-input);
 
   background-color: var(--card-bg);
   color: var(--text-color);
@@ -311,7 +353,7 @@ footer[id] {
   padding: 0.875rem 1.5rem;
 
   border: 1px solid var(--text-color);
-  border-radius: 0;
+  border-radius: var(--radius-button);
 
   background-color: var(--text-color);
   color: var(--main-bg);
@@ -319,8 +361,8 @@ footer[id] {
 }
 
 #booking-form button:hover {
-  background-color: var(--main-bg);
-  color: var(--text-color);
+  background-color: var(--accent-color);
+  color: var(--main-bg);
 }
 
 /* ========================= */
@@ -334,6 +376,7 @@ footer[id] {
 
   border: 1px solid var(--text-color);
   background-color: var(--card-bg);
+  border-radius: var(--radius-card);
 }
 
 .booking-summary h3 {
@@ -367,7 +410,7 @@ footer[id] {
   padding: 0.875rem 1.5rem;
 
   border: 1px solid var(--text-color);
-  border-radius: 0;
+  border-radius: var(--radius-button);
 
   background-color: transparent;
   color: var(--text-color);
@@ -375,7 +418,7 @@ footer[id] {
 }
 
 #new-booking-button:hover {
-  background-color: var(--text-color);
+  background-color: var(--accent-color);
   color: var(--main-bg);
 }
 
