@@ -50,6 +50,7 @@ const previousPerformanceButton = document.getElementById(
   "previous-performance",
 );
 const nextPerformanceButton = document.getElementById("next-performance");
+const performanceCards = document.querySelectorAll(".performance-card");
 
 function scrollPerformances(direction) {
   const firstCard = performanceList.querySelector(".performance-card");
@@ -176,5 +177,16 @@ bookingButtons.forEach(function (button) {
       behavior: "smooth",
       block: "start",
     });
+  });
+});
+
+// makes card hover
+performanceCards.forEach(function (card) {
+  card.addEventListener("mouseenter", function () {
+    card.classList.add("is-hovered");
+  });
+
+  card.addEventListener("mouseleave", function () {
+    card.classList.remove("is-hovered");
   });
 });
