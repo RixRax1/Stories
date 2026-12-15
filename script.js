@@ -212,3 +212,6 @@ performanceCards.forEach(function (card) {
     card.classList.remove("is-hovered");
   });
 });
+
+// Synchronize the summary with the form when the page loads.
+updateSummary();

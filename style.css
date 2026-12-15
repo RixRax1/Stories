@@ -37,7 +37,7 @@
 /* ========================= */
 
 @font-face {
-  font-family: "NotoSans";
+  font-family: "NotoSans", Arial, sans-serif;
   src: url(./fonts/NotoSansNabataean-Regular.ttf) format("truetype");
   font-weight: 400;
   font-style: normal;
@@ -221,12 +221,6 @@ footer[id] {
 
 .performance-card.is-hovered {
   transform: translateY(-0.25rem);
-}
-
-.performance-card img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
 }
 
 .performance-content {
@@ -465,7 +459,7 @@ footer[id] {
 }
 
 .footer-title {
-  font-size: 20rem;
+  font-size: min(20rem, 19vw);
   font-weight: bold;
   line-height: 1;
   font-family: "NotoSans";
